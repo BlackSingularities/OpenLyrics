@@ -1,15 +1,28 @@
-# OpenLyrics
+<!-- header:start -->
+<h1 align="center">OpenLyrics</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenLyrics – Android" width="400">
-  <img src="docs/posters/windows.png" alt="OpenLyrics – Windows" width="400">
+  <a href="https://redzikowski.com/portfolio/openlyrics"><img src="docs/readme/icon.png" alt="OpenLyrics" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openlyrics">redzikowski.com/portfolio/openlyrics</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Włączasz muzykę w dowolnym odtwarzaczu, a nad oknami pojawia się jej tekst – wiersz po wierszu, dokładnie w rytm.</strong><br>
+  <em>Play music in any player and its lyrics appear above your windows – line by line, right on the beat.</em>
+</p>
 
-<img src="artwork/app-icon.png" alt="OpenLyrics" width="128" />
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openlyrics"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenLyrics?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Ustawienia nakładki z podglądem tekstu i gotowymi stylami" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="Ustawienia czcionki: krój, rozmiary, grubość i odstępy" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="Ekran „Teraz” z podglądem nakładki i przesunięciem czasu" width="260">
+</p>
+<!-- header:end -->
 
 **Tekst odtwarzanej piosenki nad wszystkimi oknami – na Windows i Androida.** Przezroczysta nakładka bez ramki, w której wiersze przesuwają się od dołu do góry zgodnie ze znacznikami czasu. Tekst pochodzi z samego pliku muzycznego, a gdy go tam nie ma – z otwartej bazy LRCLIB.
 
@@ -84,3 +97,14 @@ gradle :shared:desktopTest
 ## Licencja
 
 MIT · Pomysł i wykonanie: Adam Rędzikowski · [redzikowski.com](https://redzikowski.com) · [☕ Postaw kawę](https://buycoffee.to/adamredzikowski)
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenLyrics – Android" width="400">
+  <img src="docs/posters/windows.png" alt="OpenLyrics – Windows" width="400">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openlyrics">redzikowski.com/portfolio/openlyrics</a></p>
+<!-- posters:end -->
