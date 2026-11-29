@@ -31,7 +31,31 @@
         "karaoke słowo po słowie",
         "7 gotowych stylów"
       ],
-      "meta": "Android 10 lub nowszy"
+      "meta": "Android 10 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "Sing *in time with the music*",
+        "lead": "Play music in any player and its lyrics appear above your windows – line by line, exactly in time.",
+        "features": [
+          "any player",
+          "lyrics from MP3, FLAC, OGG files",
+          "LRCLIB when lyrics are missing",
+          "word-by-word karaoke",
+          "7 ready-made styles"
+        ],
+        "meta": "Android 10 or newer",
+        "shots": [
+          {
+            "caption": "Overlay"
+          },
+          {
+            "caption": "Now playing"
+          },
+          {
+            "caption": "Appearance"
+          }
+        ]
+      }
     },
     {
       "platform": "windows",
@@ -60,7 +84,35 @@
         "własne kolory i czcionki",
         "zasobnik i autostart"
       ],
-      "meta": "Windows 10 i 11"
+      "meta": "Windows 10 i 11",
+      "en": {
+        "file": "windows-en.png",
+        "title": "Lyrics *above your windows*",
+        "lead": "Play music in any player and a transparent overlay shows the lyrics line by line, exactly in time.",
+        "features": [
+          "any player on the system",
+          "lyrics from the file or .lrc",
+          "LRCLIB when lyrics are missing",
+          "smooth scrolling and karaoke",
+          "custom colours and fonts",
+          "tray and autostart"
+        ],
+        "meta": "Windows 10 and 11",
+        "shots": [
+          {
+            "caption": "Overlay above all windows"
+          },
+          {
+            "caption": "Now playing and preview"
+          },
+          {
+            "caption": "Per-song time offset"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "song lyrics above any player"
+  }
 }
