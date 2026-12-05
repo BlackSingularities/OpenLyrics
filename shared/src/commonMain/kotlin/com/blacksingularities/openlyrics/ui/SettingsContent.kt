@@ -216,6 +216,18 @@ private fun About(c: LyricsController) {
                 .clickable { runCatching { c.platform.openUri("https://buycoffee.to/adamredzikowski") } }
                 .padding(horizontal = 18.dp, vertical = 10.dp),
         )
+        Text(
+            "PayPal",
+            fontSize = 13.sp,
+            color = Color.White,
+            fontWeight = FontWeight.SemiBold,
+            modifier = Modifier
+                .padding(top = 8.dp)
+                .clip(BlockShape)
+                .background(Color(0xFF0070BA))
+                .clickable { runCatching { c.platform.openUri("https://paypal.me/AdamRedzikowski") } }
+                .padding(horizontal = 18.dp, vertical = 10.dp),
+        )
         Spacer(Modifier.height(4.dp))
     }
 }
